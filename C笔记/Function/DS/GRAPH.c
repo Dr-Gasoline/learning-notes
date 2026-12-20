@@ -116,10 +116,10 @@ void Prim_Matrix(int start) {
 // ==========================================
 
 // ---------- 邻接表存储 ----------
-typedef struct EdgeNode {
+typedef struct EN {
     int adjvex; // 边指向节点的编号
     int weight;
-    struct EdgeNode *next;
+    struct EN *next;
 } EdgeNode;
 
 typedef struct VertexNode {
